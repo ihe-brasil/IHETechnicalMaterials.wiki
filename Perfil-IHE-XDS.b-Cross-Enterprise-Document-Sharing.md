@@ -1,5 +1,3 @@
-### Perfil IHE XDS.b Cross-Enterprise Document Sharing  
-
 Webinar: Document Sharing overview | https://www.youtube.com/watch?v=VG1oF5FEijY 
 
 Ferramenta de testes: [NIST XDS ToolKit](https://github.com/usnistgov/iheos-toolkit2)
