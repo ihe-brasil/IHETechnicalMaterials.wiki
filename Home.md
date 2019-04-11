@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ### Materiais Técnicos sobre Ferramentas de Testes e desenvolvimento de transações IHE ITI
 
 
