@@ -25,5 +25,5 @@ Wrappers
 Forum técnico internacional de desenvolvedores [PIXv3/PDQv3](https://groups.google.com/forum/#!forum/ihe_pix_pdq_testing)
 
 Exemplo de Conector java desenvolvido pelo [laboratório Bridge/USFC](https://bridge.ufsc.br/)
-- https://github.com/laboratoriobridge/soap-api
+- https://github.com/laboratoriobridge/mpi-client
 - https://github.com/laboratoriobridge/res-api
