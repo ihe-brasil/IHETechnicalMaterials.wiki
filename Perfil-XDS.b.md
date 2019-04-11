@@ -4,9 +4,9 @@ Webinar: Document Sharing overview | https://www.youtube.com/watch?v=VG1oF5FEijY
 
 Ferramenta de testes: [NIST XDS ToolKit](https://github.com/usnistgov/iheos-toolkit2)
 Considerações sobre o [processo de instalação](Technical%20Instructions/tech_inst-2.md) 
-[Schemas & WSDLs](./IHE%20schemas%20&%20wsdls) e [exemplos de mensagens XDS.b](./IHE%20messages%20examples/XDS.b)
+[Schemas & WSDLs](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20schemas%20&%20wsdls) e [exemplos de mensagens XDS.b](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20messages%20examples/XDS.b)
 
-[Projeto SOAPUI](./SOAPUI%20Projects/NIST%20XDS-Toolkit-Examples-soapui-project.xml) com exemplos de mensagens XDS.b baseados na utilização da ferramenta NIST XDS ToolKit 
+[Projeto SOAPUI](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/SOAPUI%20Projects/NIST%20XDS-Toolkit-Examples-soapui-project.xml) com exemplos de mensagens XDS.b baseados na utilização da ferramenta NIST XDS ToolKit 
 
 Leituras sugeridas:  
 - [IHE ITI Vol 1](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol2b.pdf#page=81) - Cross-enterprise Document Sharing
