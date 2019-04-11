@@ -1,6 +1,3 @@
-# Considerações sobre instalação da ferramenta NIST XDS ToolKit
-
-
 O XDS Toolkit é uma coleção de ferramentas de teste focadas no conjunto de perfis para compartilhamento de documentos publicada pelo Integrating the Healthcare Enterprise (IHE). O Toolkit foi desenvolvido pelo Instituto Nacional de Padrões e Tecnologia (NIST) dos Estados Unidos. Trata-se de software de código aberto, de domínio público, não coberto por direitos autorais.
 
 Informações sobre [Download e Instalação](https://github.com/usnistgov/iheos-toolkit2/wiki/installing)
