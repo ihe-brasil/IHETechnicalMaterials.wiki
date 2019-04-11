@@ -3,6 +3,7 @@
 Webinar: Document Sharing overview | https://www.youtube.com/watch?v=VG1oF5FEijY 
 
 Ferramenta de testes: [NIST XDS ToolKit](https://github.com/usnistgov/iheos-toolkit2)
+
 Considerações sobre o [processo de instalação](Technical%20Instructions/tech_inst-2.md) 
 [Schemas & WSDLs](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20schemas%20&%20wsdls) e [exemplos de mensagens XDS.b](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20messages%20examples/XDS.b)
 
