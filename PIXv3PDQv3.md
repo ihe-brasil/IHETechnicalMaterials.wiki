@@ -6,7 +6,7 @@ Ferramenta de testes: [Gazelle Patient Manager](https://gazelle.ihe.net/PatientM
 
 [Schemas & WSDLs](./IHE%20schemas%20&%20wsdls) e exemplos de mensagens [PDQv3](./IHE%20messages%20examples/PDQV3) e [PIXv3](./IHE%20messages%20examples/PIXV3) 
 
-[Projeto SOAPUI](./SOAPUI%20Projects/Gazelle-Patient-Manager-examples-soapui-project.xml) com exemplos de PIXv/PDQv3 baseados na utilização da ferramenta 
+[Projeto SOAPUI](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/SOAPUI%20Projects/Gazelle-Patient-Manager-examples-soapui-project.xml) com exemplos de PIXv/PDQv3 baseados na utilização da ferramenta 
 
 [Projeto SOAPUI](./SOAPUI%20Projects/NIST-PIXPDQ-Examples-soapui-project.xml) com exemplos de mensagens PIXv3 e PDQv3 baseado na utilização da ferramenta [NIST PIX PDQ Tool](https://pixpdqtests.nist.gov/pixpdqtool/) 
 
