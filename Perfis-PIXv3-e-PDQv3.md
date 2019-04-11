@@ -4,7 +4,7 @@ Webinar: Introduction of IHE PIX/PDQv3 Profiles | https://youtu.be/tO6Fd6oJ_3E
 
 Ferramenta de testes: [Gazelle Patient Manager](https://gazelle.ihe.net/PatientManager/home.seam)  
 
-[Schemas & WSDLs](./IHE%20schemas%20&%20wsdls) e exemplos de mensagens [PDQv3](./IHE%20messages%20examples/PDQV3) e [PIXv3](./IHE%20messages%20examples/PIXV3) 
+[Schemas & WSDLs](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20schemas%20&%20wsdls) e exemplos de mensagens [PDQv3](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20messages%20examples/PDQV3) e [PIXv3](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/IHE%20messages%20examples/PIXV3) 
 
 [Projeto SOAPUI](https://github.com/ihe-brasil/IHETechnicalMaterials/blob/master/SOAPUI%20Projects/Gazelle-Patient-Manager-examples-soapui-project.xml) com exemplos de PIXv/PDQv3 baseados na utilização da ferramenta Gazelle Patient Manager 
 
