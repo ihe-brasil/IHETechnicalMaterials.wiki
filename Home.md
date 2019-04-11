@@ -4,5 +4,5 @@
 IHE ITI Framework
 
 
-[Perfis IHE Patient Demographics Query (PDQv3) e Patient Identifier Cross-Referencing (PIXv3)](PIXv3PDQv3)
+[Perfis PIXv3 e PDQv3](Perfils PIXv3 e PDQv3)
 
